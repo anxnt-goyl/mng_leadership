@@ -73,14 +73,14 @@ export function DashboardPage() {
   return (
     <div className="space-y-8">
       {/* HERO / READINESS SCOPE (VisionX Blueprint Inspired) */}
-      <section className="rv-blueprint rv-panel rv-panel--shadow-ink p-6 sm:p-8 lg:p-10">
-        <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 items-center">
+      <section className="rv-blueprint rv-panel rv-panel--shadow-ink p-5 sm:p-8 lg:p-10">
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 sm:gap-8 items-center">
           <div className="xl:col-span-7 space-y-4">
             <span className="rv-eyebrow">Active Revision Workspace</span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-[var(--ink)] leading-[1.03]">
+            <h1 className="text-[28px] sm:text-5xl font-extrabold text-[var(--ink)] leading-[1.06]">
               Welcome back to <span className="text-[var(--blue)]">REVIZO</span>.
               <br />
-              <span className="rv-mark inline-block mt-1.5 text-2xl sm:text-3xl">
+              <span className="rv-mark inline-block mt-1.5 text-xl sm:text-3xl">
                 Focused Exam Preparation
               </span>
             </h1>
@@ -124,16 +124,16 @@ export function DashboardPage() {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-3 pt-2">
               <button
                 type="button"
                 onClick={() => navigate(continueTarget.to)}
-                className="rv-btn rv-btn--blue"
+                className="rv-btn rv-btn--blue w-full sm:w-auto"
               >
                 <Play className="w-4 h-4 fill-current" />
                 <span>Continue Revision</span>
               </button>
-              <Link to="/import" className="rv-btn rv-btn--ghost">
+              <Link to="/import" className="rv-btn rv-btn--ghost w-full sm:w-auto">
                 <FileUp className="w-4 h-4" />
                 <span>Import Questions</span>
               </Link>
@@ -210,7 +210,7 @@ export function DashboardPage() {
       ) : (
         <>
           {/* Quick Access Band: PYQs + Mock Tests + Practice + Incorrect */}
-          <section className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+          <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
             <Link
               to="/pyq"
               className="rv-panel rv-panel--hover p-5 no-underline flex flex-col justify-between gap-4"

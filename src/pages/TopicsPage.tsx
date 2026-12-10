@@ -243,11 +243,11 @@ export function TopicsPage() {
                       </div>
                     </div>
 
-                    <div className="pt-3 border-t border-[var(--line)] flex flex-wrap items-center justify-between gap-3">
+                    <div className="pt-3 border-t border-[var(--line)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                       <span className="font-mono text-xs text-[var(--mute)]">
                         {topic.completionPercent}% done · {topic.pyqCount} PYQs
                       </span>
-                      <div className="flex flex-wrap gap-2">
+                      <div className="flex flex-wrap gap-2 w-full sm:w-auto">
                         <button
                           type="button"
                           onClick={() => {
@@ -271,12 +271,15 @@ export function TopicsPage() {
                             });
                             navigate('/exam');
                           }}
-                          className="rv-btn rv-btn--ghost rv-btn--sm"
+                          className="rv-btn rv-btn--ghost rv-btn--sm flex-1 sm:flex-none"
                         >
                           <ClipboardCheck className="w-3.5 h-3.5" />
                           <span>Topic Test</span>
                         </button>
-                        <Link to={practiceUrl} className="rv-btn rv-btn--blue rv-btn--sm">
+                        <Link
+                          to={practiceUrl}
+                          className="rv-btn rv-btn--blue rv-btn--sm flex-1 sm:flex-none"
+                        >
                           <Play className="w-3.5 h-3.5" />
                           <span>
                             Practice {selectedDifficulty === 'All' ? 'Topic' : selectedDifficulty}

@@ -148,37 +148,39 @@ export function ExamPage() {
     <div className="min-h-screen flex flex-col bg-[var(--paper)]">
       {/* Exam Mode Top Bar */}
       <header className="sticky top-0 z-30 bg-[var(--ink)] text-white border-b-4 border-[var(--orange)]">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <div className="max-w-[1440px] mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3">
           <div className="min-w-0">
-            <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[var(--orange)]">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>Exam Mode · Answers Locked on Submit</span>
+            <div className="flex items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-[var(--orange)]">
+              <ShieldCheck className="w-3.5 h-3.5 flex-shrink-0" />
+              <span className="truncate">Exam Mode · Answers Locked on Submit</span>
             </div>
-            <h1 className="font-display text-lg sm:text-xl font-extrabold text-white truncate">
+            <h1 className="font-display text-base sm:text-xl font-extrabold text-white truncate">
               {draft.config.title}
             </h1>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center justify-between sm:justify-end gap-2 sm:gap-2.5 flex-wrap">
             <Timer endsAt={draft.endsAt} onExpire={() => handleFinalizeExam(true)} />
 
-            <button
-              type="button"
-              onClick={() => setPaletteOpenMobile((o) => !o)}
-              className="lg:hidden rv-btn rv-btn--ghost rv-btn--sm"
-            >
-              <Grid className="w-4 h-4" />
-              <span>Palette</span>
-            </button>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setPaletteOpenMobile((o) => !o)}
+                className="lg:hidden rv-btn rv-btn--ghost rv-btn--sm"
+              >
+                <Grid className="w-4 h-4" />
+                <span>Palette</span>
+              </button>
 
-            <button
-              type="button"
-              onClick={() => setConfirmOpen(true)}
-              className="rv-btn rv-btn--orange rv-btn--sm"
-            >
-              <CheckSquare className="w-4 h-4" />
-              <span>Submit Test</span>
-            </button>
+              <button
+                type="button"
+                onClick={() => setConfirmOpen(true)}
+                className="rv-btn rv-btn--orange rv-btn--sm"
+              >
+                <CheckSquare className="w-4 h-4" />
+                <span>Submit Test</span>
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -200,23 +202,23 @@ export function ExamPage() {
             onClearResponse={clearResponse}
           />
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-2.5 sm:gap-3">
             <button
               type="button"
               disabled={currentIdx === 0}
               onClick={() => jumpTo(Math.max(0, currentIdx - 1))}
-              className="rv-btn rv-btn--ghost"
+              className="rv-btn rv-btn--ghost flex-1 sm:flex-none"
             >
               <ChevronLeft className="w-4 h-4" />
               <span>Previous</span>
             </button>
 
-            <div className="flex items-center gap-2.5">
+            <div className="flex-1 sm:flex-none flex items-center justify-end gap-2.5">
               {currentIdx < examQuestions.length - 1 ? (
                 <button
                   type="button"
                   onClick={() => jumpTo(Math.min(examQuestions.length - 1, currentIdx + 1))}
-                  className="rv-btn rv-btn--blue"
+                  className="rv-btn rv-btn--blue w-full sm:w-auto"
                 >
                   <span>Next Question</span>
                   <ChevronRight className="w-4 h-4" />
@@ -225,7 +227,7 @@ export function ExamPage() {
                 <button
                   type="button"
                   onClick={() => setConfirmOpen(true)}
-                  className="rv-btn rv-btn--orange"
+                  className="rv-btn rv-btn--orange w-full sm:w-auto"
                 >
                   <CheckSquare className="w-4 h-4" />
                   <span>Review &amp; Submit</span>

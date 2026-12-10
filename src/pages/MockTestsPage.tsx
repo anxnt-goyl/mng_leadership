@@ -236,15 +236,19 @@ export function MockTestsPage() {
             </div>
           </div>
 
-          <div className="flex flex-wrap justify-end gap-3 pt-2">
+          <div className="flex flex-col-reverse sm:flex-row flex-wrap justify-end gap-3 pt-2">
             <button
               type="button"
               onClick={() => setPendingConfig(null)}
-              className="rv-btn rv-btn--ghost"
+              className="rv-btn rv-btn--ghost w-full sm:w-auto"
             >
               Adjust Configuration
             </button>
-            <button type="button" onClick={confirmAndStart} className="rv-btn rv-btn--blue">
+            <button
+              type="button"
+              onClick={confirmAndStart}
+              className="rv-btn rv-btn--blue w-full sm:w-auto"
+            >
               <Play className="w-4 h-4 fill-current" />
               <span>Start Exam Now</span>
             </button>
@@ -441,7 +445,7 @@ export function MockTestsPage() {
                   Separate Test for Each Previous Year Paper
                 </h2>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {pyqPapers.map((paper) => (
                   <article
                     key={paper.key}

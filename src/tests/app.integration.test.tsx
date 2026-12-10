@@ -78,6 +78,7 @@ describe('REVIZO Full Application Integration Tests', () => {
     for (const [linkText, heading] of routes) {
       clickByText(container, 'aside nav a', linkText);
       expect(container.textContent).toContain(heading);
+      expect(container.textContent).toContain('Made with ❤️ by Anant.');
     }
 
     // Verify 3 separate year-wise PYQ tests on Previous Years page

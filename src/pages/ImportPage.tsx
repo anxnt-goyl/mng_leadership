@@ -464,11 +464,11 @@ export function ImportPage() {
           className="hidden"
         />
 
-        <div className="flex flex-wrap gap-3">
+        <div className="flex flex-col sm:flex-row flex-wrap gap-3">
           <button
             type="button"
             onClick={handleExportProgress}
-            className="rv-btn rv-btn--ghost rv-btn--sm"
+            className="rv-btn rv-btn--ghost rv-btn--sm w-full sm:w-auto"
           >
             <Download className="w-4 h-4" />
             <span>Export Progress JSON</span>
@@ -477,7 +477,7 @@ export function ImportPage() {
           <button
             type="button"
             onClick={() => progressFileRef.current?.click()}
-            className="rv-btn rv-btn--ghost rv-btn--sm"
+            className="rv-btn rv-btn--ghost rv-btn--sm w-full sm:w-auto"
           >
             <Upload className="w-4 h-4" />
             <span>Import Progress JSON</span>
@@ -486,7 +486,7 @@ export function ImportPage() {
           <button
             type="button"
             onClick={() => setConfirmResetOpen(true)}
-            className="rv-btn rv-btn--danger rv-btn--sm"
+            className="rv-btn rv-btn--danger rv-btn--sm w-full sm:w-auto"
           >
             <RotateCcw className="w-4 h-4" />
             <span>Reset Student Progress</span>
@@ -496,7 +496,7 @@ export function ImportPage() {
             <button
               type="button"
               onClick={() => setConfirmClearBankOpen(true)}
-              className="rv-btn rv-btn--danger rv-btn--sm"
+              className="rv-btn rv-btn--danger rv-btn--sm w-full sm:w-auto"
             >
               <Trash2 className="w-4 h-4" />
               <span>Clear Question Bank</span>

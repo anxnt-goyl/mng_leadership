@@ -37,9 +37,23 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--body);
-  font-size: 16px;
+  font-size: clamp(15px, 0.3vw + 14.5px, 16px);
   line-height: 1.55;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+li,
+span,
+button {
+  overflow-wrap: break-word;
 }
 
 h1,
@@ -376,12 +390,45 @@ h4,
   box-shadow: 3px 3px 0 var(--blue);
 }
 
+/* Safe areas, mobile shadow scaling, and touch ergonomics */
+@media (max-width: 640px) {
+  .rv-panel--shadow-ink {
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+
+  .rv-panel--shadow-blue {
+    box-shadow: 3px 3px 0 var(--blue);
+  }
+
+  .rv-btn--sm {
+    min-height: 40px;
+    padding: 8px 13px;
+  }
+
+  .rv-c {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+@media (hover: none) {
+  .rv-panel--hover:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .rv-btn--blue:hover:not(:disabled),
+  .rv-btn--orange:hover:not(:disabled) {
+    transform: none;
+  }
+}
+
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
+
   .rv-btn,
   .rv-panel--hover,
   .rv-option {
     transition: none;
   }
 }
-

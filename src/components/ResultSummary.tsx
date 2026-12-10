@@ -210,7 +210,7 @@ export function ResultSummary({
                       {row.correct} correct · {row.incorrect} wrong · {row.unattempted} skipped
                     </p>
                   </div>
-                  <div className="flex items-center gap-3 min-w-[160px]">
+                  <div className="flex items-center gap-3 w-full sm:w-auto sm:min-w-[200px]">
                     <div className="flex-1 h-2.5 bg-[var(--tint)] rounded-full overflow-hidden border border-[var(--ink)]">
                       <div
                         className="h-full bg-[var(--blue)]"

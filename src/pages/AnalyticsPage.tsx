@@ -258,13 +258,47 @@ export function AnalyticsPage() {
             </div>
           </section>
 
-          {/* Topic-wise Accuracy Table */}
-          <section className="rv-panel p-6">
+          {/* Topic-wise Accuracy Table (Cards on Phone, Table on Tablet/Desktop) */}
+          <section className="rv-panel p-5 sm:p-6">
             <span className="rv-eyebrow">Granular Breakdown</span>
             <h2 className="text-2xl font-extrabold text-[var(--ink)] mt-1 mb-4">
               Topic-Wise Accuracy
             </h2>
-            <div className="overflow-x-auto">
+
+            {/* Mobile Card List */}
+            <div className="space-y-3 sm:hidden">
+              {topicStats.map((t) => (
+                <div
+                  key={`${t.subject}-${t.unit}-${t.topic}-m`}
+                  className="p-3.5 rounded-xl bg-[var(--paper)] border-2 border-[var(--line)] space-y-2"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <div className="font-bold text-sm text-[var(--ink)]">{t.topic}</div>
+                      <div className="font-mono text-[11px] text-[var(--mute)]">{t.subject}</div>
+                    </div>
+                    <span className="font-mono text-xs font-bold text-[var(--blue)]">
+                      {t.totalAttempts > 0 ? `${t.accuracy}%` : '—'}
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between font-mono text-xs text-[var(--mute)]">
+                    <span>
+                      {t.attemptedQuestions}/{t.totalQuestions} ({t.completionPercent}%) ·{' '}
+                      {t.totalAttempts} att
+                    </span>
+                    <Link
+                      to={`/practice?subject=${encodeURIComponent(t.subject)}&topic=${encodeURIComponent(t.topic)}`}
+                      className="font-semibold text-[var(--blue)]"
+                    >
+                      Practice →
+                    </Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Tablet & Desktop Table */}
+            <div className="hidden sm:block overflow-x-auto">
               <table className="w-full text-left border-collapse text-sm">
                 <thead>
                   <tr className="border-b-2 border-[var(--ink)] font-mono text-xs uppercase text-[var(--mute)]">
@@ -306,14 +340,36 @@ export function AnalyticsPage() {
             </div>
           </section>
 
-          {/* Mock Test History Table */}
+          {/* Mock Test History Table (Cards on Phone, Table on Tablet/Desktop) */}
           {store.mockResults.length > 0 && (
-            <section className="rv-panel p-6">
+            <section className="rv-panel p-5 sm:p-6">
               <span className="rv-eyebrow">Exam History</span>
               <h2 className="text-2xl font-extrabold text-[var(--ink)] mt-1 mb-4">
                 Mock Test Log
               </h2>
-              <div className="overflow-x-auto">
+
+              <div className="space-y-3 sm:hidden">
+                {store.mockResults.map((m) => (
+                  <div
+                    key={`${m.id}-m`}
+                    className="p-3.5 rounded-xl bg-[var(--paper)] border-2 border-[var(--line)] space-y-1.5"
+                  >
+                    <div className="font-bold text-sm text-[var(--ink)]">{m.title}</div>
+                    <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-[var(--mute)]">
+                      <span>
+                        Score: <strong className="text-[var(--ink)]">{m.score}/{m.totalQuestions}</strong>
+                      </span>
+                      <span>
+                        Acc: <strong className="text-[var(--blue)]">{m.accuracy}%</strong>
+                      </span>
+                      <span>{formatDuration(m.timeTakenSeconds)}</span>
+                      <span>{new Date(m.submittedAt).toLocaleDateString()}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="hidden sm:block overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
                     <tr className="border-b-2 border-[var(--ink)] font-mono text-xs uppercase text-[var(--mute)]">

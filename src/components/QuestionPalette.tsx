@@ -49,7 +49,7 @@ export function QuestionPalette({
         </div>
       </div>
 
-      <div className="grid grid-cols-5 gap-2 max-h-[340px] overflow-y-auto pr-1">
+      <div className="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2 max-h-[340px] overflow-y-auto pr-1">
         {questionIds.map((qId, idx) => {
           const isCurrent = idx === currentIndex;
           const isAnswered = answers[qId] !== null && answers[qId] !== undefined;
@@ -74,7 +74,7 @@ export function QuestionPalette({
               type="button"
               onClick={() => onJump(idx)}
               aria-label={`Question ${idx + 1}${isAnswered ? ', answered' : ', unanswered'}${isReview ? ', marked for review' : ''}`}
-              className={`h-9 rounded-md border-2 font-mono text-xs font-semibold transition-all cursor-pointer ${cls}`}
+              className={`h-10 rounded-md border-2 font-mono text-xs font-semibold transition-all cursor-pointer ${cls}`}
             >
               {idx + 1}
             </button>

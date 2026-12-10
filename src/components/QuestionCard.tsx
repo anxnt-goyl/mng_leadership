@@ -56,11 +56,11 @@ export function QuestionCard({
   };
 
   return (
-    <article className="relative rv-panel rv-panel--shadow-blue p-5 sm:p-7">
+    <article className="relative rv-panel rv-panel--shadow-blue p-4 sm:p-7">
       <Corners />
 
       {/* Top Metadata Header */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b-2 border-[var(--line)]">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4 sm:mb-5 border-b-2 border-[var(--line)]">
         <div className="flex flex-wrap items-center gap-2">
           <span className="px-2.5 py-1 rounded-md bg-[var(--ink)] text-white font-mono text-xs font-semibold">
             Q {String(indexNumber).padStart(2, '0')} / {String(totalCount).padStart(2, '0')}
@@ -158,15 +158,15 @@ export function QuestionCard({
 
       {/* Action bar inside card */}
       {mode === 'practice' && !submitted && onSubmitAnswer && (
-        <div className="mt-6 pt-4 border-t border-[var(--line)] flex flex-wrap items-center justify-between gap-3">
-          <p className="font-mono text-xs text-[var(--mute)]">
+        <div className="mt-6 pt-4 border-t border-[var(--line)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p className="font-mono text-xs text-[var(--mute)] hidden sm:block">
             Select an option (1–4) and submit to lock your answer.
           </p>
           <button
             type="button"
             disabled={selectedOption === null}
             onClick={onSubmitAnswer}
-            className="rv-btn rv-btn--blue"
+            className="rv-btn rv-btn--blue w-full sm:w-auto sm:ml-auto"
           >
             Submit Answer
           </button>

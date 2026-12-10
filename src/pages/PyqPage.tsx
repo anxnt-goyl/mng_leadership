@@ -301,7 +301,7 @@ export function PyqPage() {
                     </div>
                   </div>
 
-                  <div className="pt-3 border-t border-[var(--line)] flex flex-wrap gap-2">
+                  <div className="pt-3 border-t border-[var(--line)] flex flex-col sm:flex-row flex-wrap gap-2">
                     <button
                       type="button"
                       onClick={() =>
@@ -310,14 +310,14 @@ export function PyqPage() {
                           paper.questions.map((q) => q.id)
                         )
                       }
-                      className="rv-btn rv-btn--blue rv-btn--sm"
+                      className="rv-btn rv-btn--blue rv-btn--sm w-full sm:w-auto"
                     >
                       <ClipboardCheck className="w-4 h-4" />
                       <span>Start {paper.year} Test (60 min)</span>
                     </button>
                     <Link
                       to={`/practice?mode=pyq&subject=${encodeURIComponent(paper.subject)}&year=${encodeURIComponent(paper.year)}&paperTitle=${encodeURIComponent(paper.paperTitle)}`}
-                      className="rv-btn rv-btn--ghost rv-btn--sm"
+                      className="rv-btn rv-btn--ghost rv-btn--sm w-full sm:w-auto"
                     >
                       <Play className="w-3.5 h-3.5" />
                       <span>Practice Mode</span>

@@ -82,7 +82,7 @@ export function TrendColumnChart({
       {points.length === 0 ? (
         <p className="text-sm text-[var(--mute)]">{emptyMessage}</p>
       ) : (
-        <div className="flex items-end gap-2 sm:gap-3 h-48 pt-6 pb-2 border-b-2 border-[var(--ink)]">
+        <div className="flex items-end gap-1.5 sm:gap-3 h-44 sm:h-48 pt-6 pb-2 border-b-2 border-[var(--ink)]">
           {points.map((pt, idx) => (
             <div
               key={`${pt.label}-${idx}`}

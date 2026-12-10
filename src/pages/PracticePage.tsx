@@ -540,7 +540,7 @@ export function PracticePage() {
                   {submittedCount}/{sessionQuestions.length} submitted
                 </strong>
               </span>
-              <span className="text-[var(--mute)]">
+              <span className="text-[var(--mute)] hidden md:inline">
                 Shortcuts: [1–4] Select · [Enter] Submit/Next · [←/→] Navigate · [B] Bookmark ·
                 [M] Revise Later
               </span>
@@ -610,15 +610,15 @@ export function PracticePage() {
           )}
 
           {/* Question Navigation Bar */}
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center justify-between gap-2.5 sm:gap-3">
             <button
               type="button"
               disabled={currentIndex === 0}
               onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-              className="rv-btn rv-btn--ghost"
+              className="rv-btn rv-btn--ghost flex-1 sm:flex-none"
             >
               <ChevronLeft className="w-4 h-4" />
-              <span>Previous Question</span>
+              <span>Previous</span>
             </button>
 
             {currentIndex < sessionQuestions.length - 1 ? (
@@ -627,7 +627,7 @@ export function PracticePage() {
                 onClick={() =>
                   setCurrentIndex((i) => Math.min(sessionQuestions.length - 1, i + 1))
                 }
-                className="rv-btn rv-btn--blue"
+                className="rv-btn rv-btn--blue flex-1 sm:flex-none"
               >
                 <span>Next Question</span>
                 <ChevronRight className="w-4 h-4" />
@@ -636,10 +636,10 @@ export function PracticePage() {
               <button
                 type="button"
                 onClick={handleFinishSession}
-                className="rv-btn rv-btn--orange"
+                className="rv-btn rv-btn--orange flex-1 sm:flex-none"
               >
                 <CheckSquare className="w-4 h-4" />
-                <span>Finish &amp; View Summary</span>
+                <span>Finish &amp; Review</span>
               </button>
             )}
           </div>
