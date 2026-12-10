@@ -42,6 +42,7 @@ describe('REVIZO Full Application Integration Tests', () => {
   beforeEach(() => {
     localStorage.clear();
     window.history.pushState({}, '', '/');
+    window.location.hash = '#/';
     container = document.createElement('div');
     document.body.appendChild(container);
     root = createRoot(container);
@@ -169,7 +170,7 @@ describe('REVIZO Full Application Integration Tests', () => {
       root.unmount();
     });
     root = createRoot(container);
-    window.history.pushState({}, '', '/');
+    window.location.hash = '#/';
     act(() => {
       root.render(<App />);
     });

@@ -1,4 +1,4 @@
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { RevizoProvider } from './context/RevizoContext';
 import { AnalyticsPage } from './pages/AnalyticsPage';
@@ -16,7 +16,7 @@ import { TopicsPage } from './pages/TopicsPage';
 export function App() {
   return (
     <RevizoProvider>
-      <BrowserRouter>
+      <HashRouter>
         <Layout>
           <Routes>
             <Route path="/" element={<DashboardPage />} />
@@ -33,7 +33,7 @@ export function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Layout>
-      </BrowserRouter>
+      </HashRouter>
     </RevizoProvider>
   );
 }
