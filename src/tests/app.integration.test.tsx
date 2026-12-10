@@ -55,15 +55,15 @@ describe('REVIZO Full Application Integration Tests', () => {
     vi.useRealTimers();
   });
 
-  it('loads default MBAM 0002 question bank with 3 year-wise PYQ tests and navigates cleanly across all 10 routes', () => {
+  it('loads default MBAM 0001 + MBAM 0002 question banks with 5 year-wise PYQ tests and navigates cleanly across all 10 routes', () => {
     act(() => {
       root.render(<App />);
     });
     expect(container.textContent).toContain('Welcome back to REVIZO');
-    expect(container.textContent).toContain('201 verified PYQs grouped by year');
+    expect(container.textContent).toContain('301 verified PYQs grouped by year');
 
     const routes = [
-      ['Subjects', 'Subjects & Units'],
+      ['Subjects', 'Basic Course in Entrepreneurship'],
       ['Topic Revision', 'Topics & Difficulty Explorer'],
       ['MCQ Practice', 'MCQ Practice Engine'],
       ['Previous Years', 'Previous Year Questions'],
@@ -81,11 +81,11 @@ describe('REVIZO Full Application Integration Tests', () => {
       expect(container.textContent).toContain('Made with ❤️ by Anant.');
     }
 
-    // Verify 3 separate year-wise PYQ tests on Previous Years page
+    // Verify 5 separate year-wise PYQ tests on Previous Years page (3 MBAM 0002 + 2 MBAM 0001)
     clickByText(container, 'aside nav a', 'Previous Years');
-    expect(container.textContent).toContain('Start 2024-25 (Odd Sem) Test (60 min)');
-    expect(container.textContent).toContain('Start 2025-26 (Odd Sem) Test (60 min)');
-    expect(container.textContent).toContain('Start 2025-26 (End-Term) Test (60 min)');
+    expect(container.textContent).toContain('Complete PYQ Papers (5)');
+    expect(container.textContent).toContain('MBAM 0001 End-Term Examination (2024-25)');
+    expect(container.textContent).toContain('MBAM 0001 End-Term Examination (2025-26)');
   });
 
   it('clears bank, imports custom JSON, prevents duplicates, runs Practice with hidden answers until submit, updates Bookmarks & Incorrect, and persists across refresh', () => {

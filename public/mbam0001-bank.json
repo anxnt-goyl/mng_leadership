@@ -1,0 +1,4852 @@
+[
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "A person who recognizes an opportunity and takes steps to convert it into a business is called a:",
+    "options": [
+      "Manager",
+      "Entrepreneur",
+      "Supplier",
+      "Employee"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Entrepreneur.",
+    "questionNumber": 1
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "E-Cell stands for:",
+    "options": [
+      "Economic Cell",
+      "Entrepreneurial Cell",
+      "Electronic Cell",
+      "E-commerce Cell"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Entrepreneurial Cell (corrected from typo C in source answer table).",
+    "questionNumber": 2
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "In the DISRUPT model, the letter D stands for:",
+    "options": [
+      "Discover",
+      "Define",
+      "Deliver",
+      "Develop"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Define.",
+    "questionNumber": 3
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Effectuation is most closely associated with:",
+    "options": [
+      "Planning everything in advance",
+      "Working with available means first",
+      "Avoiding all uncertainty",
+      "Strict forecasting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Working with available means first.",
+    "questionNumber": 4
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "An inventor primarily:",
+    "options": [
+      "Uses inventions commercially",
+      "Discovers new methods and materials",
+      "Manages an established company",
+      "Raises public deposits"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Discovers new methods and materials.",
+    "questionNumber": 5
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which of the following is a characteristic of an entrepreneur?",
+    "options": [
+      "Avoiding all decisions",
+      "Creativity",
+      "Rejecting collaboration",
+      "Refusing flexibility"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Creativity.",
+    "questionNumber": 6
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement is listed as a myth about entrepreneurs?",
+    "options": [
+      "They can be trained",
+      "They take calculated risks",
+      "They are born, not made",
+      "They may have mentors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — They are born, not made.",
+    "questionNumber": 7
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "An entrepreneur who introduces new goods and methods of production is known as:",
+    "options": [
+      "Drone",
+      "Fabian",
+      "Innovative",
+      "Imitative"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Innovative.",
+    "questionNumber": 8
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "An entrepreneur who adopts successful innovations introduced by others is:",
+    "options": [
+      "Imitative",
+      "Innovative",
+      "Drone",
+      "Fabian"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Imitative.",
+    "questionNumber": 9
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "A very cautious entrepreneur who imitates only when necessary is:",
+    "options": [
+      "Innovative",
+      "Fabian",
+      "Drone",
+      "Social"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Fabian.",
+    "questionNumber": 10
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "An entrepreneur who refuses to change even when returns decline is:",
+    "options": [
+      "Imitative",
+      "Innovative",
+      "Drone",
+      "Fabian"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Drone.",
+    "questionNumber": 11
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Availability of transport, electricity, labour and raw materials is part of the:",
+    "options": [
+      "Industrial environment",
+      "Social environment",
+      "Legal environment",
+      "Personal environment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Industrial environment.",
+    "questionNumber": 12
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Family structure, social values and ethical standards are part of the:",
+    "options": [
+      "Technological environment",
+      "Social environment",
+      "Economic environment",
+      "Political environment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Social environment.",
+    "questionNumber": 13
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "The word “motivation” originates from the Latin word meaning:",
+    "options": [
+      "To lead",
+      "To move",
+      "To create",
+      "To achieve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — To move.",
+    "questionNumber": 14
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which theory explains five levels of human needs?",
+    "options": [
+      "McClelland's theory",
+      "Maslow's need theory",
+      "Schumpeter's theory",
+      "Lean theory"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Maslow's need theory.",
+    "questionNumber": 15
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "According to Maslow, food and water are examples of:",
+    "options": [
+      "Esteem needs",
+      "Social needs",
+      "Physiological needs",
+      "Safety needs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Physiological needs.",
+    "questionNumber": 16
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "In Maslow's hierarchy, the highest level is:",
+    "options": [
+      "Safety",
+      "Esteem",
+      "Self-actualization",
+      "Social belonging"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Self-actualization.",
+    "questionNumber": 17
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "David McClelland's theory includes achievement, power and:",
+    "options": [
+      "Security",
+      "Affiliation",
+      "Innovation",
+      "Profit"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Affiliation.",
+    "questionNumber": 18
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "A venture primarily created to solve community problems is an example of:",
+    "options": [
+      "Social entrepreneurship",
+      "Drone entrepreneurship",
+      "Large-company entrepreneurship",
+      "Intrapreneurship"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Social entrepreneurship.",
+    "questionNumber": 19
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "An employee who develops innovative ideas for their own company is called an:",
+    "options": [
+      "Imitator",
+      "Intrapreneur",
+      "Angel investor",
+      "Franchisee"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Intrapreneur.",
+    "questionNumber": 20
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which factor includes interest rates, inflation and exchange rates?",
+    "options": [
+      "Social",
+      "Economic",
+      "Legal",
+      "Environmental"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Economic.",
+    "questionNumber": 21
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Licences, permits and intellectual-property protection are examples of:",
+    "options": [
+      "Legal factors",
+      "Social factors",
+      "Economic factors",
+      "Industrial factors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Legal factors.",
+    "questionNumber": 22
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Carbon footprint and climate-change impacts belong to:",
+    "options": [
+      "Political factors",
+      "Environmental factors",
+      "Demographic factors",
+      "Financial factors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Environmental factors.",
+    "questionNumber": 23
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "The traditional marketing mix is commonly known as the:",
+    "options": [
+      "3 Cs",
+      "4 Ps",
+      "5 Ms",
+      "7 Rs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — 4 Ps.",
+    "questionNumber": 24
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which of the following is one of the 4 Ps?",
+    "options": [
+      "People",
+      "Process",
+      "Product",
+      "Purpose"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Product.",
+    "questionNumber": 25
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "STP stands for:",
+    "options": [
+      "Sales, Trade, Promotion",
+      "Segmentation, Targeting, Positioning",
+      "Strategy, Timing, Pricing",
+      "Service, Talent, Profit"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Segmentation, Targeting, Positioning.",
+    "questionNumber": 26
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Segmentation based on country, state or region is:",
+    "options": [
+      "Demographic",
+      "Behavioural",
+      "Geographic",
+      "Psychographic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Geographic.",
+    "questionNumber": 27
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Segmentation based on age, gender and occupation is:",
+    "options": [
+      "Demographic",
+      "Geographic",
+      "Psychographic",
+      "Behavioural"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Demographic.",
+    "questionNumber": 28
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "Seed capital is primarily used at which stage?",
+    "options": [
+      "Mature expansion",
+      "Idea stage",
+      "Public listing",
+      "Closure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Idea stage.",
+    "questionNumber": 29
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Project Management (Gantt, CPM, PERT)",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "isPYQ": false,
+    "year": null,
+    "question": "A Gantt chart is mainly used for:",
+    "options": [
+      "Time scheduling",
+      "Customer segmentation",
+      "Equity valuation",
+      "Market research"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Time scheduling.",
+    "questionNumber": 30
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement best describes entrepreneurship's contribution to an economy?",
+    "options": [
+      "Only increases imports",
+      "Creates jobs, promotes innovation and can enhance GDP",
+      "Eliminates competition",
+      "Guarantees profits to every firm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Creates jobs, promotes innovation and can enhance GDP.",
+    "questionNumber": 31
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement best distinguishes an innovator from an inventor in Schumpeter's explanation?",
+    "options": [
+      "An innovator only discovers materials",
+      "An inventor commercializes every discovery",
+      "An innovator uses inventions to create new combinations",
+      "There is no distinction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — An innovator uses inventions to create new combinations.",
+    "questionNumber": 32
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "An entrepreneur who convinces suppliers and customers to support a new venture is demonstrating:",
+    "options": [
+      "Persuasiveness",
+      "Rigidity",
+      "Avoidance",
+      "Passivity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Persuasiveness.",
+    "questionNumber": 33
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A producer adopts a competitor's successful production technique but does not create it. This producer is:",
+    "options": [
+      "Fabian",
+      "Innovative",
+      "Imitative",
+      "Drone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Imitative.",
+    "questionNumber": 34
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A business owner delays adopting a new process until failure to adopt would damage the firm's position. This is typical of a:",
+    "options": [
+      "Drone entrepreneur",
+      "Fabian entrepreneur",
+      "Innovative entrepreneur",
+      "Social entrepreneur"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Fabian entrepreneur.",
+    "questionNumber": 35
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A government reduces industrial restrictions and offers incentives to new ventures. Which factor is most directly involved?",
+    "options": [
+      "Political environment",
+      "Psychographic environment",
+      "Behavioural environment",
+      "Personal motivation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Political environment.",
+    "questionNumber": 36
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A shortage of skilled labour, electricity and transport facilities is most directly a constraint in the:",
+    "options": [
+      "Industrial environment",
+      "Social environment",
+      "Legal environment",
+      "Demographic segment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Industrial environment.",
+    "questionNumber": 37
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "An entrepreneur seeks recognition, respect and appreciation from society. According to Maslow, this reflects:",
+    "options": [
+      "Safety needs",
+      "Esteem needs",
+      "Physiological needs",
+      "Self-actualization"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Esteem needs.",
+    "questionNumber": 38
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder who wants to influence decisions and guide others is demonstrating McClelland's need for:",
+    "options": [
+      "Affiliation",
+      "Power",
+      "Achievement",
+      "Security"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Power.",
+    "questionNumber": 39
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which need is associated with friendly and close interpersonal relationships in McClelland's theory?",
+    "options": [
+      "Achievement",
+      "Power",
+      "Affiliation",
+      "Esteem"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Affiliation.",
+    "questionNumber": 40
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A local grocery shop owned by one person, serving nearby customers and having no major expansion plan is:",
+    "options": [
+      "Scalable startup",
+      "Small-business entrepreneurship",
+      "Large-company entrepreneurship",
+      "Social entrepreneurship"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Small-business entrepreneurship.",
+    "questionNumber": 41
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A new venture attracts outside investors and reinvests revenue for rapid expansion from the beginning. It is most likely:",
+    "options": [
+      "Small business",
+      "Scalable startup",
+      "Drone enterprise",
+      "Co-operative society"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Scalable startup.",
+    "questionNumber": 42
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A large established company develops new products as customer needs and competition change. This illustrates:",
+    "options": [
+      "Large-company entrepreneurship",
+      "Fabian entrepreneurship",
+      "Only social entrepreneurship",
+      "Sole proprietorship"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Large-company entrepreneurship.",
+    "questionNumber": 43
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which is a key distinction between an entrepreneur and an intrapreneur?",
+    "options": [
+      "An intrapreneur innovates within an existing organization",
+      "An entrepreneur is always an employee",
+      "An intrapreneur must own the company",
+      "Only entrepreneurs can develop ideas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — An intrapreneur innovates within an existing organization.",
+    "questionNumber": 44
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A proposed product may be produced with available machinery and production capability. Which feasibility is being examined?",
+    "options": [
+      "Technical",
+      "Financial",
+      "Environmental",
+      "Social"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Technical.",
+    "questionNumber": 45
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder estimates whether expected funds and costs make the idea affordable. This is primarily:",
+    "options": [
+      "Financial feasibility",
+      "Technical feasibility",
+      "Legal segmentation",
+      "Positioning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Financial feasibility.",
+    "questionNumber": 46
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company examines inflation, interest rates and employment rates before launch. These are:",
+    "options": [
+      "Economic factors",
+      "Legal factors",
+      "Technological factors",
+      "Psychographic factors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Economic factors.",
+    "questionNumber": 47
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company checks consumer beliefs, demographic trends and lifestyle changes. These are:",
+    "options": [
+      "Social factors",
+      "Legal factors",
+      "Political factors",
+      "Technical factors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Social factors.",
+    "questionNumber": 48
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company decides the retail outlets and online channels through which its product will reach buyers. Which marketing-mix element is involved?",
+    "options": [
+      "Product",
+      "Price",
+      "Place",
+      "Promotion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Place.",
+    "questionNumber": 49
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A firm uses mass advertising to reach a broad audience. In the course material this is classified as:",
+    "options": [
+      "Below-the-line advertising",
+      "Above-the-line advertising",
+      "Personal selling only",
+      "Direct production"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Above-the-line advertising.",
+    "questionNumber": 50
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A fitness brand groups customers according to workout frequency and app usage. This is:",
+    "options": [
+      "Geographic segmentation",
+      "Behavioural segmentation",
+      "Demographic segmentation",
+      "Psychographic segmentation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Behavioural segmentation.",
+    "questionNumber": 51
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company selects a customer segment after assessing its size, profitability and reachability. This step is:",
+    "options": [
+      "Positioning",
+      "Targeting",
+      "Product development",
+      "Promotion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Targeting.",
+    "questionNumber": 52
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A brand creates a distinctive message to connect with its selected audience and stand apart from competitors. This is:",
+    "options": [
+      "Segmentation",
+      "Targeting",
+      "Positioning",
+      "Market sizing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Positioning.",
+    "questionNumber": 53
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which is an internal source of finance?",
+    "options": [
+      "Venture capital",
+      "Bank loan",
+      "Personal savings",
+      "Crowdfunding"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Personal savings.",
+    "questionNumber": 54
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A key limitation of using personal savings and family funds is that:",
+    "options": [
+      "They always require equity dilution",
+      "Funds may be limited",
+      "They always require collateral",
+      "They guarantee rapid scaling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Funds may be limited.",
+    "questionNumber": 55
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "An early-stage wealthy individual invests money and offers mentorship in return for equity. This is most likely:",
+    "options": [
+      "Angel investment",
+      "Bank term loan",
+      "Crowdfunding",
+      "Government subsidy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Angel investment.",
+    "questionNumber": 56
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which source typically involves investment firms funding high-risk, high-growth startups?",
+    "options": [
+      "Venture capital",
+      "Personal savings",
+      "Trade credit only",
+      "Donation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Venture capital.",
+    "questionNumber": 57
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "Raising relatively small contributions from a large number of people is called:",
+    "options": [
+      "Factoring",
+      "Crowdfunding",
+      "Bootstrapping",
+      "Leasing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Crowdfunding.",
+    "questionNumber": 58
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "A business owned, managed and controlled by one individual, who receives profits and bears risks, is:",
+    "options": [
+      "Partnership",
+      "Sole proprietorship",
+      "Public company",
+      "Co-operative"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Sole proprietorship.",
+    "questionNumber": 59
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": false,
+    "year": null,
+    "question": "In a Joint Hindu Family business, the head of the family who controls the business is called:",
+    "options": [
+      "Promoter",
+      "Karta",
+      "Auditor",
+      "Nominee"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Karta.",
+    "questionNumber": 60
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which sequence best reflects Schumpeter's explanation of entrepreneurial contribution to economic development?",
+    "options": [
+      "Routine administration -> cost control -> stability",
+      "New combinations of production -> innovation -> dynamic economic change",
+      "Invention alone -> automatic market success",
+      "Government ownership -> monopoly -> development"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — New combinations of production -> innovation -> dynamic economic change.",
+    "questionNumber": 61
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder changes the product after customer feedback, reallocates resources and makes timely choices despite uncertainty. Which combination of traits is most evident?",
+    "options": [
+      "Flexibility and decisiveness",
+      "Rigidity and passivity",
+      "Avoidance and dependence",
+      "Imitation and refusal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Flexibility and decisiveness.",
+    "questionNumber": 62
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A firm continues using an outdated production method even while competitors adopt better methods and its returns fall. Which classification best fits?",
+    "options": [
+      "Fabian",
+      "Drone",
+      "Imitative",
+      "Innovative"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Drone.",
+    "questionNumber": 63
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A business faces a new consumer-protection regulation and needs a licence to operate. Which part of the external environment should it assess?",
+    "options": [
+      "Legal",
+      "Technological",
+      "Psychographic",
+      "Industrial only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Legal.",
+    "questionNumber": 64
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A startup's production cost changes because automation and R&D developments alter its industry. Which environmental category is most directly involved?",
+    "options": [
+      "Social",
+      "Technological",
+      "Political",
+      "Demographic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Technological.",
+    "questionNumber": 65
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder chooses challenging but attainable goals, accepts personal responsibility and seeks concrete feedback. This profile is most closely associated with:",
+    "options": [
+      "High need for achievement",
+      "High need for affiliation only",
+      "Safety motivation",
+      "Low achievement motivation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — High need for achievement.",
+    "questionNumber": 66
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement about McClelland's three needs is consistent with the course material?",
+    "options": [
+      "Only one need can ever operate in a person",
+      "Achievement, power and affiliation may act simultaneously",
+      "Affiliation is the only entrepreneurial motive",
+      "Power means financial security"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Achievement, power and affiliation may act simultaneously.",
+    "questionNumber": 67
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "An entrepreneur has met basic survival and security needs and now seeks acceptance, love and belonging. Which Maslow level is involved?",
+    "options": [
+      "Physiological",
+      "Safety",
+      "Social",
+      "Esteem"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Social.",
+    "questionNumber": 68
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A social venture uses grants, donations and sponsorships and directs money toward solving community issues. Its primary orientation is:",
+    "options": [
+      "Maximizing owner withdrawals",
+      "Social impact",
+      "Acquiring competitors",
+      "Short-term speculative trading"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Social impact.",
+    "questionNumber": 69
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which combination most strongly signals scalable-startup entrepreneurship rather than small-business entrepreneurship?",
+    "options": [
+      "Local focus, limited expansion and early profit",
+      "Growth vision from day one, external investors and reinvestment for expansion",
+      "Family ownership and no outside funding",
+      "Refusal to modify production"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Growth vision from day one, external investors and reinvestment for expansion.",
+    "questionNumber": 70
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "An employee independently explores market trends and develops a new service within the employer's company without bearing the venture's ownership risk. The employee is acting as:",
+    "options": [
+      "An intrapreneur",
+      "A sole proprietor",
+      "A venture capitalist",
+      "A co-parcener"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — An intrapreneur.",
+    "questionNumber": 71
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A startup checks whether its product can be manufactured with the available equipment, skills and production process. Which evaluation is primary?",
+    "options": [
+      "Technical feasibility",
+      "Financial feasibility",
+      "Economic environment",
+      "Positioning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Technical feasibility.",
+    "questionNumber": 72
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder evaluates whether a product will comply with environmental rules and avoid unacceptable ecological harm. Which viability check is central?",
+    "options": [
+      "Technical",
+      "Financial",
+      "Environmental",
+      "Sales"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Environmental.",
+    "questionNumber": 73
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company compares the likely demand and wider economic conditions for a proposed service before committing funds. This is most closely related to:",
+    "options": [
+      "Economic analysis",
+      "Only product design",
+      "Only legal registration",
+      "Only promotion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Economic analysis.",
+    "questionNumber": 74
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which of the following is correctly matched?",
+    "options": [
+      "Interest rate — social factor",
+      "IP protection — legal factor",
+      "Carbon footprint — economic factor",
+      "Lifestyle trend — technological factor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — IP protection — legal factor.",
+    "questionNumber": 75
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company sells software directly to individual consumers. Which business-model category best describes the transaction?",
+    "options": [
+      "B2B",
+      "B2C",
+      "HUF",
+      "CPM"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — B2C.",
+    "questionNumber": 76
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A software provider sells an inventory platform to a retail chain. This is an example of:",
+    "options": [
+      "B2C",
+      "B2B",
+      "Crowdfunding",
+      "Social segmentation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — B2B.",
+    "questionNumber": 77
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Why does a startup build an MVP before investing in a complete product?",
+    "options": [
+      "To avoid all customer feedback",
+      "To test assumptions and obtain early user feedback with a basic version",
+      "To guarantee market leadership",
+      "To replace all financial analysis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — To test assumptions and obtain early user feedback with a basic version.",
+    "questionNumber": 78
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A startup creates a working demo and tests it with prospective users before adding advanced features. This action is best described as:",
+    "options": [
+      "Early validation",
+      "Market saturation",
+      "Final mass production",
+      "Equity dilution"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Early validation.",
+    "questionNumber": 79
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which comparison between seed capital and venture capital matches the uploaded material?",
+    "options": [
+      "Seed: growth stage, large amount; VC: idea stage, small amount",
+      "Seed: idea stage, small amount, very high risk; VC: growth stage, large amount, high risk",
+      "Both are identical in stage and amount",
+      "Seed capital is always a bank loan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Seed: idea stage, small amount, very high risk; VC: growth stage, large amount, high risk.",
+    "questionNumber": 80
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A startup needs a large amount to scale quickly and is prepared for high growth expectations and equity-based investment. Which source is most suitable?",
+    "options": [
+      "Personal savings only",
+      "Venture capital",
+      "Donation-only funding",
+      "Short-term family borrowing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Venture capital.",
+    "questionNumber": 81
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A bank provides a structured loan but requires collateral and interest. Which trade-off does this illustrate?",
+    "options": [
+      "Bank finance provides structured funding but creates repayment cost/security requirements",
+      "Bank finance never requires repayment",
+      "Bank finance always transfers ownership",
+      "Bank finance is a grant"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Bank finance provides structured funding but creates repayment cost/security requirements.",
+    "questionNumber": 82
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which initiative in the supplied financing notes is specifically described as providing loans for SC/ST and women entrepreneurs?",
+    "options": [
+      "Startup India",
+      "Stand-Up India",
+      "Atal Innovation Mission",
+      "SIDBI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Stand-Up India.",
+    "questionNumber": 83
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A micro entrepreneur seeks a micro loan under a scheme with Shishu, Kishor and Tarun categories. The relevant scheme is:",
+    "options": [
+      "MUDRA Yojana",
+      "Startup India",
+      "Stand-Up India",
+      "AIM"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — MUDRA Yojana.",
+    "questionNumber": 84
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which institution is described in the notes as providing funding to MSMEs and startups?",
+    "options": [
+      "SIDBI",
+      "SEBI",
+      "NITI Aayog",
+      "RBI alone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — SIDBI.",
+    "questionNumber": 85
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A business relation involves persons agreeing to share profits from a business carried on by all or any one acting for all. This describes:",
+    "options": [
+      "Sole proprietorship",
+      "Partnership",
+      "Co-operative society",
+      "Private company"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Partnership.",
+    "questionNumber": 86
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement about a co-operative society is supported by the course material?",
+    "options": [
+      "It is formed solely to maximize one investor’s return",
+      "It is a voluntary association formed for members' welfare",
+      "It is controlled by one karta",
+      "It cannot have a separate legal identity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — It is a voluntary association formed for members' welfare.",
+    "questionNumber": 87
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement distinguishes a private company from a public company in the supplied notes?",
+    "options": [
+      "A private company invites the public to subscribe freely",
+      "A private company restricts share transfer and does not invite the public to subscribe",
+      "A public company has a maximum of 200 members",
+      "A public company must restrict transfer of securities"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — A private company restricts share transfer and does not invite the public to subscribe.",
+    "questionNumber": 88
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company segments customers by hobbies and lifestyle, then selects the segment it can reach profitably. Which order of STP activities is correct?",
+    "options": [
+      "Positioning -> targeting -> segmentation",
+      "Segmentation -> targeting -> positioning",
+      "Targeting -> positioning -> segmentation",
+      "Segmentation -> positioning -> targeting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Segmentation -> targeting -> positioning.",
+    "questionNumber": 89
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Project Management (Gantt, CPM, PERT)",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which tool is explicitly described in the PYQ as visualizing the sequence of tasks over time in a project?",
+    "options": [
+      "Fishbone diagram",
+      "Gantt chart",
+      "TOWS matrix",
+      "CPM only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Gantt chart.",
+    "questionNumber": 90
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A researcher discovers a new material. Another founder combines that material with an existing production process to create a commercially useful product. Under Schumpeter's distinction, the two roles are respectively:",
+    "options": [
+      "Innovator and inventor",
+      "Inventor and innovator",
+      "Manager and inventor",
+      "Entrepreneur and manager"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Inventor and innovator.",
+    "questionNumber": 91
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A proposed venture is exposed simultaneously to changing tax policy, inflation, consumer lifestyle shifts, automation and climate risk. Which analytical approach best captures these distinct external dimensions?",
+    "options": [
+      "Treat all changes as financial factors",
+      "Classify them respectively as political, economic, social, technological and environmental factors",
+      "Treat all changes as legal factors",
+      "Ignore non-market influences"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Classify them respectively as political, economic, social, technological and environmental factors.",
+    "questionNumber": 92
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder seeks to realize full personal potential after satisfying basic, safety, belonging and esteem needs. Which interpretation is most accurate?",
+    "options": [
+      "Self-actualization is the highest Maslow level",
+      "Esteem is the highest Maslow level",
+      "Affiliation is the highest Maslow level",
+      "Safety is the highest Maslow level"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Self-actualization is the highest Maslow level.",
+    "questionNumber": 93
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder prefers moderate, realistic goals, personal responsibility and specific feedback. Which inference is strongest?",
+    "options": [
+      "The founder is primarily driven by need for affiliation",
+      "The founder demonstrates a high need for achievement",
+      "The founder avoids challenging tasks",
+      "The founder is motivated only by security"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — The founder demonstrates a high need for achievement.",
+    "questionNumber": 94
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "An entrepreneur initially refuses a new production method, studies competitors cautiously, and adopts it only when non-adoption threatens the firm's position. What is the best classification?",
+    "options": [
+      "Drone",
+      "Fabian",
+      "Innovative",
+      "Imitative by immediate choice"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Fabian.",
+    "questionNumber": 95
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A mission-led enterprise earns income but reinvests it into research and community goals, relying partly on grants and donations. Which classification best fits the course's description?",
+    "options": [
+      "Social entrepreneurship",
+      "Large-company entrepreneurship",
+      "Small-business entrepreneurship only",
+      "Intrapreneurship"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Social entrepreneurship.",
+    "questionNumber": 96
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement is the most accurate implication of intrapreneurship as described in the material?",
+    "options": [
+      "The employee must personally own the company",
+      "The employee applies entrepreneurial skills inside an existing organization",
+      "The employee bears all external investor risk",
+      "The employee cannot introduce new concepts"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — The employee applies entrepreneurial skills inside an existing organization.",
+    "questionNumber": 97
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder has a technically workable prototype and sufficient funding, but a planned factory would violate environmental requirements. Which conclusion is most defensible?",
+    "options": [
+      "The idea is fully viable because technical and financial checks passed",
+      "Environmental feasibility remains a barrier despite technical and financial viability",
+      "Only demographic segmentation is required",
+      "The founder should ignore environmental rules"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Environmental feasibility remains a barrier despite technical and financial viability.",
+    "questionNumber": 98
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A firm relocates facilities from a high-tax jurisdiction to a lower-tax jurisdiction with better grants. Which factor is directly driving this decision?",
+    "options": [
+      "Political factor",
+      "Psychographic factor",
+      "Behavioural factor",
+      "Technological factor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Political factor.",
+    "questionNumber": 99
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A detergent company modifies the direction and layout of an advertisement after studying local reading habits. Which factor from the material best explains the adaptation?",
+    "options": [
+      "Social factor",
+      "Financial factor",
+      "Technical feasibility",
+      "Legal structure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Social factor.",
+    "questionNumber": 100
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A platform charges a fee each time a buyer and seller complete a transaction. Which revenue stream does this represent?",
+    "options": [
+      "Subscription",
+      "Commission-based revenue",
+      "Licensing",
+      "Donation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Commission-based revenue.",
+    "questionNumber": 101
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company charges customers at regular intervals for continued access to its service. Which revenue stream is most consistent?",
+    "options": [
+      "Subscription-based revenue",
+      "Commission-based revenue",
+      "One-time donation",
+      "Equity financing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Subscription-based revenue.",
+    "questionNumber": 102
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder has two possible product designs and wants to learn which one users prefer before full development. Which method is most aligned with lean validation?",
+    "options": [
+      "Build both complete products at scale",
+      "Test a simple version or alternatives with users and use feedback to iterate",
+      "Avoid testing until launch",
+      "Choose solely by founder preference"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Test a simple version or alternatives with users and use feedback to iterate.",
+    "questionNumber": 103
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement best distinguishes a prototype from a fully finished commercial product in an early validation process?",
+    "options": [
+      "A prototype is an early representation used to explore or test a solution",
+      "A prototype is always the final mass-produced product",
+      "A prototype eliminates the need for customer feedback",
+      "A prototype is a funding source"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — A prototype is an early representation used to explore or test a solution.",
+    "questionNumber": 104
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Why should an entrepreneur estimate the size of an opportunity before scaling a solution?",
+    "options": [
+      "To understand the potential market and judge whether the opportunity justifies resources",
+      "To determine the founder's family membership",
+      "To avoid identifying customers",
+      "To replace all feasibility analysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — To understand the potential market and judge whether the opportunity justifies resources.",
+    "questionNumber": 105
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder needs funds for prototype construction and market research at the idea stage, with the aim of reducing early-stage risk and attracting future investors. Which financing source is most aligned?",
+    "options": [
+      "Seed capital",
+      "Growth-stage venture capital only",
+      "Public share issue",
+      "Working capital loan only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Seed capital.",
+    "questionNumber": 106
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement correctly captures a key limitation of angel investment described in the notes?",
+    "options": [
+      "It always requires collateral",
+      "It may dilute the founder's equity",
+      "It provides no mentorship",
+      "It is available only after an IPO"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — It may dilute the founder's equity.",
+    "questionNumber": 107
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A high-growth startup receives equity-based, long-term investment from a firm focused on scalability. This is:",
+    "options": [
+      "Venture capital",
+      "A bank overdraft",
+      "A personal saving",
+      "A government tax rebate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Venture capital.",
+    "questionNumber": 108
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A registered startup seeks tax benefits, funding support and simplified compliance. Which initiative in the supplied notes is the closest match?",
+    "options": [
+      "Startup India",
+      "MUDRA",
+      "Stand-Up India",
+      "AIM only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Startup India.",
+    "questionNumber": 109
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A college wants to strengthen innovation labs and startup support. Which government initiative in the financing notes is most directly relevant?",
+    "options": [
+      "Atal Innovation Mission",
+      "Stand-Up India",
+      "MUDRA Shishu",
+      "Private company registration"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Atal Innovation Mission.",
+    "questionNumber": 110
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A family business is governed by Hindu law, membership is based on birth in the family, and the eldest member controls it. Identify the structure and manager.",
+    "options": [
+      "Partnership; managing partner",
+      "HUF; karta",
+      "Co-operative; chairperson",
+      "Private company; auditor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — HUF; karta.",
+    "questionNumber": 111
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Which statement follows from the notes on a public company?",
+    "options": [
+      "It must have at least 7 members and has no maximum member limit",
+      "It can have no more than 200 members",
+      "It cannot invite public subscription",
+      "It must restrict transfer of securities"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — It must have at least 7 members and has no maximum member limit.",
+    "questionNumber": 112
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A group wants an organization based on voluntary membership and members' welfare, with a distinct legal identity after registration. Which form is most suitable?",
+    "options": [
+      "Co-operative society",
+      "Sole proprietorship",
+      "Drone enterprise",
+      "Informal sole trader"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Co-operative society.",
+    "questionNumber": 113
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A company changes product features, pricing, distribution and promotional communication to match market needs. Which concept integrates these decisions?",
+    "options": [
+      "Marketing mix",
+      "Only segmentation",
+      "Only sales planning",
+      "Only market sizing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Marketing mix.",
+    "questionNumber": 114
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "Two segments are equally large, but one is more profitable and easier to reach. Based on the supplied STP notes, which should receive stronger consideration for targeting?",
+    "options": [
+      "The segment with higher profitability and reachability",
+      "Always the segment with the most members",
+      "The segment with the least access",
+      "Neither; targeting ignores data"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — The segment with higher profitability and reachability.",
+    "questionNumber": 115
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A brand first divides customers by age and lifestyle, selects young fitness-focused customers, and then communicates a distinct health-oriented benefit. Which step is the positioning step?",
+    "options": [
+      "Dividing customers by age and lifestyle",
+      "Selecting young fitness-focused customers",
+      "Communicating the distinct health-oriented benefit",
+      "Collecting raw customer data"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Communicating the distinct health-oriented benefit.",
+    "questionNumber": 116
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Project Management (Gantt, CPM, PERT)",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A project manager wants to identify the critical sequence of activities that determines the project's completion time. Which syllabus tool is most directly associated with critical-path analysis?",
+    "options": [
+      "CPM",
+      "STP",
+      "MVP",
+      "PESTLE"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — CPM.",
+    "questionNumber": 117
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Project Management (Gantt, CPM, PERT)",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A project involves uncertain activity durations and the manager needs a technique that accounts for uncertainty in time estimates. Which tool is most appropriate?",
+    "options": [
+      "PERT",
+      "Gantt chart only",
+      "Marketing mix",
+      "Lean Canvas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — PERT.",
+    "questionNumber": 118
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A sales manager sets monthly targets and allocates responsibilities among salespeople. This is primarily an activity of:",
+    "options": [
+      "Sales planning",
+      "Positioning",
+      "Technical feasibility",
+      "Seed financing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Sales planning.",
+    "questionNumber": 119
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Super Hard",
+    "isPYQ": false,
+    "year": null,
+    "question": "A venture changes its offering after observing that users do not respond to its original solution demo. Which principle is being applied?",
+    "options": [
+      "Iterative validation and learning",
+      "Rigid execution",
+      "Avoiding customer feedback",
+      "Maximizing fixed costs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Iterative validation and learning.",
+    "questionNumber": 120
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "Riya notices that local shopkeepers struggle to track inventory. She interviews them, identifies a recurring problem and starts developing a simple digital tool. Which entrepreneurial action is most clearly demonstrated?",
+    "options": [
+      "Opportunity recognition and initiative",
+      "Routine supervision only",
+      "Avoidance of risk",
+      "Copying without understanding"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Opportunity recognition and initiative.",
+    "questionNumber": 121
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A student does not invent a new sensor but combines an available sensor with a new service model to solve a delivery problem. In Schumpeter's distinction, the student is acting mainly as a(n):",
+    "options": [
+      "Inventor",
+      "Innovator",
+      "Auditor",
+      "Supplier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Innovator.",
+    "questionNumber": 122
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A manufacturer sees a rival's successful packaging technology and adopts it without developing the technology independently. Which type is the manufacturer?",
+    "options": [
+      "Innovative",
+      "Imitative",
+      "Drone",
+      "Fabian"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Imitative.",
+    "questionNumber": 123
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A factory owner refuses to change a process despite falling returns and competitors becoming more efficient. Which type best describes the owner?",
+    "options": [
+      "Fabian",
+      "Drone",
+      "Innovative",
+      "Imitative"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Drone.",
+    "questionNumber": 124
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A business owner is hesitant about adopting a new process, but finally changes only when it becomes clear that not changing will cause a loss of competitive position. Identify the type.",
+    "options": [
+      "Fabian",
+      "Drone",
+      "Innovative",
+      "Social"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Fabian.",
+    "questionNumber": 125
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder sets a challenging but achievable sales target, takes personal responsibility and asks for measurable feedback after each month. Which McClelland need is dominant?",
+    "options": [
+      "Need for affiliation",
+      "Need for achievement",
+      "Need for power",
+      "Need for safety"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Need for achievement.",
+    "questionNumber": 126
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "After achieving financial security, a founder wants to build friendships and feel accepted by a professional community. Which Maslow need is being addressed?",
+    "options": [
+      "Physiological",
+      "Safety",
+      "Social/belonging",
+      "Self-actualization"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Social/belonging.",
+    "questionNumber": 127
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A team leader wants to influence decisions and direct the actions of others. Which McClelland need is most visible?",
+    "options": [
+      "Power",
+      "Affiliation",
+      "Achievement",
+      "Physiological"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Power.",
+    "questionNumber": 128
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A startup finds that reliable electricity, transport, labour and raw materials are difficult to access in its proposed location. Which factor is the immediate concern?",
+    "options": [
+      "Industrial environment",
+      "Psychographic environment",
+      "Promotion mix",
+      "Ownership structure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Industrial environment.",
+    "questionNumber": 129
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A new law changes the licences required to operate a food-processing unit. Which external factor should the founder review?",
+    "options": [
+      "Legal",
+      "Social",
+      "Technological",
+      "Behavioural"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Legal.",
+    "questionNumber": 130
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A business faces rising inflation and interest rates, affecting the affordability of its planned loan. These are:",
+    "options": [
+      "Economic factors",
+      "Social factors",
+      "Environmental factors",
+      "Psychographic factors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Economic factors.",
+    "questionNumber": 131
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder has enough capital and customers are interested, but the available machinery cannot produce the proposed product at the required quality. Which feasibility check has failed?",
+    "options": [
+      "Technical feasibility",
+      "Financial feasibility",
+      "Market positioning",
+      "Demographic segmentation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Technical feasibility.",
+    "questionNumber": 132
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A proposed factory can be built and financed, but the process would breach environmental requirements. Which analysis identifies this issue?",
+    "options": [
+      "Environmental analysis",
+      "Behavioural analysis",
+      "Targeting",
+      "Revenue-stream analysis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Environmental analysis.",
+    "questionNumber": 133
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A startup studies tax policy, fiscal incentives and restrictions on competition before choosing a location. Which factor is it evaluating?",
+    "options": [
+      "Political",
+      "Psychographic",
+      "Technological",
+      "Demographic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Political.",
+    "questionNumber": 134
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A team spends time observing customers' daily struggles before designing a product. Which approach does this reflect?",
+    "options": [
+      "Design thinking and problem identification",
+      "Mass production",
+      "Financial auditing",
+      "Equity dilution"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Design thinking and problem identification.",
+    "questionNumber": 135
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder releases a basic working version of an app to a small group to collect feedback before adding advanced features. This is:",
+    "options": [
+      "MVP-based early validation",
+      "A fully finished product launch",
+      "Market saturation",
+      "A public issue"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — MVP-based early validation.",
+    "questionNumber": 136
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A founder tests two versions of a product pitch with sample audiences to see which message resonates. This method is:",
+    "options": [
+      "A/B testing",
+      "Break-even analysis",
+      "PERT",
+      "Crowdfunding"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — A/B testing.",
+    "questionNumber": 137
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "An online marketplace earns money each time a buyer and seller complete a transaction. Which revenue stream is used?",
+    "options": [
+      "Commission-based",
+      "Subscription-based",
+      "Donation-based",
+      "Licensing only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Commission-based.",
+    "questionNumber": 138
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A learning platform charges users a fixed monthly fee for access to lessons. Which revenue stream is this?",
+    "options": [
+      "Commission",
+      "Subscription",
+      "Donation",
+      "Seed capital"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Subscription.",
+    "questionNumber": 139
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A manufacturer sells components directly to another company that uses them in its own products. Which model applies?",
+    "options": [
+      "B2C",
+      "B2B",
+      "Social entrepreneurship only",
+      "Crowdfunding"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — B2B.",
+    "questionNumber": 140
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A student uses personal savings to build a small food-delivery app. What is the source of finance?",
+    "options": [
+      "Internal finance",
+      "Venture capital",
+      "Bank term loan",
+      "Government grant"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Internal finance.",
+    "questionNumber": 141
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "An early-stage founder receives ₹25 lakh from a wealthy individual in return for 10% equity and also receives guidance. Which source is this?",
+    "options": [
+      "Angel investment",
+      "Bank loan",
+      "Crowdfunding",
+      "MUDRA loan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Angel investment.",
+    "questionNumber": 142
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A high-growth startup seeks a large equity-based investment to scale into new markets and accepts strong growth expectations. Which source is the best fit?",
+    "options": [
+      "Venture capital",
+      "Personal savings",
+      "Small family loan",
+      "Donation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Venture capital.",
+    "questionNumber": 143
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A woman entrepreneur plans to establish a manufacturing unit and seeks a loan under a scheme intended for women and SC/ST entrepreneurs. Which scheme should she examine?",
+    "options": [
+      "Stand-Up India",
+      "Startup India",
+      "AIM",
+      "SIDBI only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Stand-Up India.",
+    "questionNumber": 144
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A small mobile-repair business needs a micro loan and is considering Shishu, Kishor or Tarun categories. Which scheme is relevant?",
+    "options": [
+      "MUDRA Yojana",
+      "Stand-Up India",
+      "Atal Innovation Mission",
+      "Startup India tax benefits"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — MUDRA Yojana.",
+    "questionNumber": 145
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "Arjun wants to run a small home-based bakery alone, retain full control and keep legal formalities limited. Which structure best matches the PYQ-style situation?",
+    "options": [
+      "Partnership",
+      "Company",
+      "Sole proprietorship",
+      "Co-operative"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Sole proprietorship.",
+    "questionNumber": 146
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A family enterprise is owned by members of a Hindu Undivided Family and controlled by its eldest member. What is the controller called?",
+    "options": [
+      "Karta",
+      "Angel",
+      "Promoter",
+      "Auditor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Karta.",
+    "questionNumber": 147
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "Ten people voluntarily join to improve members' welfare, contribute share capital and register the organization. Which form is described?",
+    "options": [
+      "Co-operative society",
+      "Sole proprietorship",
+      "Private company",
+      "Venture capital fund"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Co-operative society.",
+    "questionNumber": 148
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "A beverage seller groups customers into children who prefer sweet drinks, adults seeking healthy drinks and athletes seeking energy drinks. Which STP step is this?",
+    "options": [
+      "Segmentation",
+      "Targeting",
+      "Positioning",
+      "Sales planning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Segmentation.",
+    "questionNumber": 149
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "Case Study",
+    "difficulty": "Case Study",
+    "isPYQ": false,
+    "year": null,
+    "question": "After creating customer groups, the beverage seller chooses children who pass the stall daily and are likely to buy sweet drinks. Which step is this?",
+    "options": [
+      "Positioning",
+      "Targeting",
+      "Segmentation",
+      "Promotion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Targeting.",
+    "questionNumber": 150
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "The person who undertakes and operates the new enterprise is known as:",
+    "options": [
+      "Businessman",
+      "Trader",
+      "Operator",
+      "Entrepreneur"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — Entrepreneur.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 1
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "The process undertaken by an entrepreneur to augment his business interest is known as:",
+    "options": [
+      "Entrepreneurship",
+      "Business",
+      "Family business",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Entrepreneurship.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 2
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which factor affects entrepreneurship?",
+    "options": [
+      "Culture and sports",
+      "Behaviour and thinking",
+      "Financial assistance and growth of education",
+      "Entertainment facility and competition"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Behaviour and thinking.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 3
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "What do you understand by “Hunger for Success” in entrepreneurial process?",
+    "options": [
+      "Fire in belly and dreams of riches",
+      "Fire for hungry",
+      "Want of something good to eat",
+      "Want of a big business"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Fire in belly and dreams of riches.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 4
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Function of Entrepreneur include:",
+    "options": [
+      "Idea generation and scanning of the best suitable idea",
+      "Determination of the money objectives",
+      "Idea manipulation and scanning of others' idea",
+      "Determination of the selling objectives"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Idea generation and scanning of the best suitable idea.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 5
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "_____ is an employee with entrepreneurial skills and is responsible for developing innovative ideas, products, or services for their company.",
+    "options": [
+      "Entrepreneur",
+      "Intrapreneur",
+      "Agripreneur",
+      "Marketer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Intrapreneur.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 6
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which statement is true to differentiate between Entrepreneur and Intrapreneur?",
+    "options": [
+      "Entrepreneurs can raise funds while intrapreneurs cannot raise the funds",
+      "Intrapreneurs can raise the funds while entrepreneurs can't raise funds",
+      "Entrepreneur and intrapreneur both can raise funds",
+      "Entrepreneur and intrapreneur both can't raise funds"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Entrepreneurs can raise funds while intrapreneurs cannot raise the funds.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 7
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Why do companies encourage intrapreneurship?",
+    "options": [
+      "To increase employee salaries",
+      "To drive innovation and stay competitive",
+      "To avoid paying taxes",
+      "To reduce employee workload"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — To drive innovation and stay competitive.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 8
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which below statement signifies the Entrepreneurship contribution in developing economy?",
+    "options": [
+      "It provides immediate large-scale employment",
+      "It provides immediate large-scale business expansion",
+      "It helps immediate world economic contribution",
+      "It helps immediate market penetration"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — It helps immediate world economic contribution.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 9
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "In the acronym PESTLE, S stands for:",
+    "options": [
+      "Scientific",
+      "Social",
+      "Support",
+      "Strategic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Social.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 10
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Risk-taking capability of an entrepreneur means:",
+    "options": [
+      "An entrepreneur should always take risk",
+      "An entrepreneur should take calculated risk",
+      "An entrepreneur should never look for risk involved in process",
+      "An entrepreneur should never have risk in his whole process"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — An entrepreneur should take calculated risk.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 11
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Based on technology entrepreneurs could be categories as:",
+    "options": [
+      "Technical and Non-Technical Entrepreneur",
+      "Technical and High-Technical Entrepreneur",
+      "Extremely Non-Technical and Highly Technical Entrepreneur",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Technical and Non-Technical Entrepreneur.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 12
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Based on size we can categorize entrepreneurs into which of the following category?",
+    "options": [
+      "Small scale, medium scale, large scale entrepreneurs",
+      "Small scale, trading entrepreneurs, large scale entrepreneurs",
+      "Big entrepreneurs, medium scale entrepreneurs, large scale entrepreneurs",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Small scale, medium scale, large scale entrepreneurs.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 13
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "The Entrepreneurs who duplicate the technology and techniques innovated by others are known as:",
+    "options": [
+      "Fabian Entrepreneurs",
+      "Drone Entrepreneurs",
+      "Imitative Entrepreneurs",
+      "Solo Entrepreneurs"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Imitative Entrepreneurs.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 14
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "“Entrepreneurs are often high-tech wizards”. This statement is:",
+    "options": [
+      "Absolutely true",
+      "Partially true",
+      "Absolutely wrong",
+      "Partially wrong"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Partially true.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 15
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Motivation is the:",
+    "options": [
+      "Inner force which keeps us towards doing the things",
+      "External force which stops us for doing things",
+      "Nighters internal nor external force",
+      "Only external force"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Inner force which keeps us towards doing the things.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 16
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Innovation theory of motivation given by:",
+    "options": [
+      "Abraham Maslow's",
+      "Webber",
+      "Schumpeter",
+      "None"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Schumpeter.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 17
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "In Maslow’s hierarchy of need the basic need of human being is known as:",
+    "options": [
+      "Psychological need",
+      "Safety need",
+      "Social need",
+      "Physiological need"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — Physiological need.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 18
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Self-Actualization means:",
+    "options": [
+      "Realizing one's full potential",
+      "Realizing one's richness",
+      "Feeling of fulfillment in respect of money",
+      "Trust of one's own behaviour"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Realizing one's full potential.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 19
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Who is known as “Father of Entrepreneurship”?",
+    "options": [
+      "Paul Reynolds",
+      "Bill Gate",
+      "Joseph A. Schumpeter",
+      "Thomas Edison Paul Reynolds"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Joseph A. Schumpeter.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 20
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "He gave a model of motivation which is based on three types of needs, namely, achievement, power and affiliation.",
+    "options": [
+      "B. F. Skinner",
+      "Herzberg",
+      "David McClelland",
+      "Schumpeter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — David McClelland.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 21
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "_____ a drive to excel, advance and grow.",
+    "options": [
+      "Need for achievement",
+      "Need for power",
+      "Need for affiliation",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Need for achievement.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 22
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "_____ entrepreneurs are characterized by very great caution and doubtful in experimenting any change in their enterprises.",
+    "options": [
+      "Fabian Entrepreneurs",
+      "Drone Entrepreneurs",
+      "Imitative Entrepreneurs",
+      "Solo Entrepreneurs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Fabian Entrepreneurs.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 23
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Entrepreneurship Development Program is helpful to:",
+    "options": [
+      "First generation entrepreneurs",
+      "Employees of an organization",
+      "Well established business",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — First generation entrepreneurs.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 24
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Pilot-in-the-plane means:",
+    "options": [
+      "You are the owner and financer of your own business",
+      "You can create your own opportunities",
+      "You can run business as per your choice",
+      "You can't do anything with your business"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — You can create your own opportunities.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 25
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which of the following is NOT one of the five common myths about entrepreneurs?",
+    "options": [
+      "Entrepreneurs think only about money",
+      "Entrepreneurs are moderate risk takers",
+      "Entrepreneurs should be young and energetic",
+      "Entrepreneurs love the spotlight"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Entrepreneurs are moderate risk takers.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 26
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "It is the highest level of needs of Maslow’s hierarchy of needs.",
+    "options": [
+      "Psychological need",
+      "Safety need",
+      "Social need",
+      "Self-actualization needs"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — Self-actualization needs.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 27
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "“Entrepreneurs should only invest as much as they are willing to lose” this statement pertains to:",
+    "options": [
+      "Principal of Bird-in-hand",
+      "Lemonade Principal",
+      "Affordable loss",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Affordable loss.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 28
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Functions of Entrepreneurship cell are:",
+    "options": [
+      "To Inspire GenNext",
+      "To organize workshops and national level competition",
+      "To enhance networking of students",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of the above.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 29
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "_____ is the process of creating something new, which is central to the entrepreneurial process.",
+    "options": [
+      "Modernism",
+      "Innovation",
+      "Execution",
+      "Creativity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Innovation.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 30
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which of the following is NOT a core characteristic of most entrepreneurs?",
+    "options": [
+      "Risk Taker",
+      "Selfish",
+      "Confident",
+      "Independent"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Selfish.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 31
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "What is the term for the process of dividing a total market into subgroups so that each group consists of buyers and users who share similar characteristics, but who are different from those in other groups?",
+    "options": [
+      "Niche Marketing",
+      "Market Targeting",
+      "Market Positioning",
+      "Market Segmentation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — Market Segmentation.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 32
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "If a large company acquires small business entrepreneurship, then a small business is called:",
+    "options": [
+      "Scalable Startup entrepreneurship",
+      "Large company entrepreneurship",
+      "Social entrepreneurship",
+      "Small Business Entrepreneurship"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Large company entrepreneurship.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 33
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Dividing the tourist market into domestic tourists and foreign tourists is an example of:",
+    "options": [
+      "Geographic segmentation",
+      "Demographic segmentation",
+      "Psychographic segmentation",
+      "Behavioural segmentation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Geographic segmentation.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 34
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Feasibility and viability of the idea could be tested for which of the following:",
+    "options": [
+      "Technical feasibility",
+      "Legal feasibility",
+      "Environmental and social sustainability",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of the above.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 35
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Microsoft by Bill Gates is an example of which type of entrepreneurship?",
+    "options": [
+      "Innovation",
+      "Agricultural",
+      "Social",
+      "Joint"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Innovation.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 36
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "In which of the following types, does the entrepreneur work as a middle man?",
+    "options": [
+      "Joint",
+      "Private",
+      "Social",
+      "Trading"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — Trading.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 37
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "What is STP Marketing?",
+    "options": [
+      "Segmentation, targeting, and positioning",
+      "Segmenting, telling, positioning",
+      "Selling, targeting, and positioning",
+      "Segmentation, targeting, and posting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Segmentation, targeting, and positioning.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 38
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Private companies:",
+    "options": [
+      "Can issue its shares",
+      "Can't issue its shares",
+      "Can only purchase shares",
+      "Can distributes its shares"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Can't issue its shares.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 39
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Seed capital is the funding required:",
+    "options": [
+      "To get a new business started",
+      "To get training and placements",
+      "To expand business",
+      "To close down market activity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — To get a new business started.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 40
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Seed fund and Venture Capital:",
+    "options": [
+      "Are the same things",
+      "Are the opposite to each other",
+      "Are the different types of account statements",
+      "Are two different types of funding given to entrepreneurs at different stages of business"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — Are two different types of funding given to entrepreneurs at different stages of business.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 41
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Sulabh International by Dr. Bindeshwar Pathak is an example of _____ entrepreneurship.",
+    "options": [
+      "Innovative",
+      "Social",
+      "Public",
+      "Joint"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Social.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 42
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which of the following is not an example of self-employment?",
+    "options": [
+      "Doctor working at a city hospital",
+      "The doctor doing private practice",
+      "Shop owner",
+      "Cafe owner"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Doctor working at a city hospital.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 43
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Product, Price, Place and Promotion are the part of:",
+    "options": [
+      "Marketing Mix",
+      "Sales Promotion",
+      "Marketing concept",
+      "Sales Concept"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Marketing Mix.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 44
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Segmentation of Market refers to:",
+    "options": [
+      "Dividing heterogeneous market into homogeneous market",
+      "Dividing market according to Demography's",
+      "Dividing market according to geographies",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Dividing heterogeneous market into homogeneous market.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 45
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Positioning is helpful to:",
+    "options": [
+      "Create product image in consumers mind",
+      "Create value for consumers money",
+      "Make an emotional appeal",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of the above.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 46
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Initiatives taken by Government of India to help entrepreneurs are:",
+    "options": [
+      "Start-Up India & Stand-Up India",
+      "Atal Innovation Mission",
+      "MGNREGA",
+      "A and B are correct"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — A and B are correct.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 47
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "If a company decides to sell its products online instead of physical stores, it is making a decision about which “P”?",
+    "options": [
+      "Price",
+      "Product",
+      "Place",
+      "Promotion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Place.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 48
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which of the following is a common myth about entrepreneurship?",
+    "options": [
+      "Entrepreneurs are born, not made",
+      "Entrepreneurs always start with a lot of money",
+      "Entrepreneurs take extreme risks",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of the above.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 49
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2024-25",
+    "question": "Which of the following statement is true in case of Partnership firms?",
+    "options": [
+      "Partnership firms has limited liability",
+      "Partnership firms has unlimited liability",
+      "Both A & B are correct",
+      "None of them are correct"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Partnership firms has unlimited liability.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2024-25)",
+    "questionNumber": 50
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "The person who recognizes opportunities and initiates steps to convert them into business is called:",
+    "options": [
+      "Manager",
+      "Entrepreneur",
+      "Worker",
+      "Supplier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Entrepreneur.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 1
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Entrepreneurship refers to:",
+    "options": [
+      "Trading of goods only",
+      "Process of creating something new and assuming risks",
+      "Government business activity",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Process of creating something new and assuming risks.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 2
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Entrepreneurship contributes to an economy by:",
+    "options": [
+      "Creating jobs",
+      "Promoting innovation",
+      "Enhancing GDP",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of the above.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 3
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "The Need for Achievement theory was propounded by:",
+    "options": [
+      "Maslow",
+      "McClelland",
+      "Herzberg",
+      "Alderfer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — McClelland.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 4
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Effectuation is associated with:",
+    "options": [
+      "Planning everything in advance",
+      "Working with available means first",
+      "Avoiding uncertainty",
+      "Strict forecasting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Working with available means first.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 5
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "E-Cell stands for (2025-26):",
+    "options": [
+      "Entrepreneurial Cell",
+      "Economic Cell",
+      "Electronic Cell",
+      "E-commerce Cell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Entrepreneurial Cell.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 6
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Design Thinking primarily focuses on:",
+    "options": [
+      "User-centered problem solving",
+      "Financial modeling",
+      "Branding",
+      "Production planning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — User-centered problem solving.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 7
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "In the DISRUPT model, D stands for (2025-26):",
+    "options": [
+      "Develop",
+      "Discover",
+      "Define",
+      "Deliver"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Define.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 8
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "The Lean Canvas emphasizes:",
+    "options": [
+      "Detailed business planning",
+      "Quick testing and validation",
+      "Long forecasting",
+      "Branding design"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Quick testing and validation.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 9
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Proprietorship is owned by:",
+    "options": [
+      "One person",
+      "Two partners",
+      "Government",
+      "Shareholders"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — One person.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 10
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Co-operative organization works on:",
+    "options": [
+      "Profit maximization",
+      "Welfare and mutual help",
+      "Investor benefit",
+      "Stock trading"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Welfare and mutual help.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 11
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Government support schemes for entrepreneurs include:",
+    "options": [
+      "Startup India",
+      "Stand-Up India",
+      "Mudra Loan",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of these.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 12
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "STP refers to:",
+    "options": [
+      "Segmentation, Targeting, Positioning",
+      "Selling, Trading, Promotion",
+      "Service, Talent, Price",
+      "Stock, Trade, Profit"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Segmentation, Targeting, Positioning.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 13
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Project Management (Gantt, CPM, PERT)",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Gantt Chart is mainly used for:",
+    "options": [
+      "Time scheduling",
+      "Financial planning",
+      "Sales forecasting",
+      "Customer survey"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Time scheduling.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 14
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "An essential skill for entrepreneurs:",
+    "options": [
+      "Communication",
+      "Leadership",
+      "Problem solving",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of these.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 15
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Entrepreneurship plays a significant role in an economy by:",
+    "options": [
+      "Increasing employment opportunities",
+      "Promoting competition",
+      "Enhancing innovation",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Correct Answer: D — All of the above.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 16
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Which political factor influences entrepreneurship?",
+    "options": [
+      "Government stability",
+      "Personal motivation",
+      "Family business background",
+      "Risk-taking ability"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Government stability.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 17
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Entrepreneurial growth is slower in societies where:",
+    "options": [
+      "Risk is encouraged",
+      "Failure is criticized",
+      "Innovation is rewarded",
+      "Productivity is valued"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Failure is criticized.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 18
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Creativity in entrepreneurship means:",
+    "options": [
+      "Copying existing solutions",
+      "Modifying others' ideas",
+      "Generating new and useful ideas",
+      "Avoiding innovation"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Generating new and useful ideas.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 19
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Which is a myth about entrepreneurs?",
+    "options": [
+      "They are born, not made",
+      "They take calculated risks",
+      "They learn from failures",
+      "They can be trained"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — They are born, not made.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 20
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Entrepreneurs with a proactive style:",
+    "options": [
+      "Wait for opportunities",
+      "Create opportunities",
+      "Resist change",
+      "Avoid responsibility"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Create opportunities.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 21
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A startup is generally characterized by:",
+    "options": [
+      "High uncertainty",
+      "Stable revenue",
+      "Low innovation",
+      "Large workforce"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — High uncertainty.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 22
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Problem identification helps entrepreneurs in:",
+    "options": [
+      "Understanding unmet needs",
+      "Copying competitors",
+      "Avoiding market analysis",
+      "Increasing cost only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Understanding unmet needs.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 23
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "The DISRUPT Model is used in:",
+    "options": [
+      "Market research",
+      "Innovation and idea transformation",
+      "Employee turnover planning",
+      "Pricing analysis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Innovation and idea transformation.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 24
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Technical feasibility checks:",
+    "options": [
+      "Production capability",
+      "Market share",
+      "Employee turnover",
+      "Branding"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Production capability.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 25
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A new product requires high-tech machinery. Before starting production, the founder checks whether the technology is available and affordable. This represents:",
+    "options": [
+      "Technical feasibility",
+      "Market demand",
+      "Organizational structure",
+      "Branding strategy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Technical feasibility.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 26
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Seed capital is used for:",
+    "options": [
+      "Scaling business",
+      "Idea development stage",
+      "IPO launch",
+      "Market monopoly"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Idea development stage.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 27
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "MUDRA scheme provides loans primarily to:",
+    "options": [
+      "Corporations",
+      "Small micro entrepreneurs",
+      "Foreign companies",
+      "Public banks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Small micro entrepreneurs.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 28
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Team building requires:",
+    "options": [
+      "Right capacity and mindset selection",
+      "Only technical skills",
+      "Only academic qualification",
+      "No interpersonal skills"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Right capacity and mindset selection.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 29
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Project Management (Gantt, CPM, PERT)",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "PERT focuses on:",
+    "options": [
+      "Time estimation under uncertain conditions",
+      "Production scheduling only",
+      "Employee motivation",
+      "Budget auditing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Time estimation under uncertain conditions.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 30
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Environment & Motivation",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A country with supportive tax policies, startup subsidies, and innovation grants is likely to see:",
+    "options": [
+      "Decline in entrepreneurship",
+      "Growth in entrepreneurship",
+      "No change in entrepreneurial activities",
+      "Entrepreneurs shifting abroad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Growth in entrepreneurship.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 31
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "MVP means:",
+    "options": [
+      "Fully finished product",
+      "Basic test version",
+      "Luxury variant",
+      "None"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Basic test version.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 32
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A founder fails initially but continues adjusting the business idea. This demonstrates:",
+    "options": [
+      "Persistence",
+      "Avoidance",
+      "Lack of planning",
+      "Rigid thinking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Persistence.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 33
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A group of startups, universities, investors, and mentors working collectively forms a:",
+    "options": [
+      "Startup ecosystem",
+      "Production cluster",
+      "Co-working lease system",
+      "Sales channel chain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Startup ecosystem.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 34
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A founder tests if manufacturing their product will violate any environmental rules. This refers to:",
+    "options": [
+      "Environmental feasibility",
+      "Technical feasibility",
+      "Financial feasibility",
+      "Product positioning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Environmental feasibility.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 35
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Types of Entrepreneurs & Intrapreneurship",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A founder chooses eco-friendly materials to reduce waste and environmental damage. This aligns with:",
+    "options": [
+      "Sustainable entrepreneurship",
+      "Industrial cost minimization",
+      "Monopoly creation",
+      "Import substitution"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Sustainable entrepreneurship.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 36
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A founder continuously monitors customer feedback and updates product features accordingly. This reflects:",
+    "options": [
+      "Iterative improvement",
+      "Market neglect",
+      "Financial mismanagement",
+      "Rigid strategy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Iterative improvement.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 37
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Entrepreneurship Basics & Traits",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A student believes “Entrepreneurs are born, not made” and avoids entrepreneurship courses. This belief reflects:",
+    "options": [
+      "Entrepreneurial encouragement",
+      "A common myth",
+      "Realistic assessment",
+      "Financial literacy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — A common myth.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 38
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A founder begins validating their product by creating a simple prototype to collect user feedback early. This step is known as:",
+    "options": [
+      "MVP creation",
+      "Market saturation",
+      "Branding",
+      "Price testing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — MVP creation.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 39
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Project Management (Gantt, CPM, PERT)",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "For visualizing the sequence of tasks over time in a project, the best tool is:",
+    "options": [
+      "CPM",
+      "Gantt Chart",
+      "TOWS matrix",
+      "Fishbone diagram"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Gantt Chart.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 40
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "An e-commerce startup earns revenue every time a buyer and seller complete a transaction on its platform. This is an example of:",
+    "options": [
+      "Commission-based revenue",
+      "Subscription-based revenue",
+      "Licensing revenue",
+      "Donation revenue"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Commission-based revenue.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 41
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A founder is uncertain whether her marketing messaging resonates with customers. She decides to test two versions of her product pitch with sample audiences. This method is called:",
+    "options": [
+      "Break-even analysis",
+      "A/B testing",
+      "Revenue forecasting",
+      "Market monopoly control"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — A/B testing.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 42
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Business Models, Lean & MVP",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Riya has built a simple working version of her online meal-planning app to test whether users find it helpful before adding advanced features. This early test version is called:",
+    "options": [
+      "Prototype",
+      "MVP",
+      "Full Product",
+      "Pilot Project"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — MVP.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 43
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A business wants shared decision-making and limited liability protection. It should form:",
+    "options": [
+      "LLP",
+      "Sole proprietorship",
+      "Traditional partnership",
+      "Joint family business"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — LLP.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 44
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "The entrepreneur then creates a specific message and value for that chosen group. This is:",
+    "options": [
+      "Positioning",
+      "Pricing",
+      "Promotion",
+      "Perception management"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Positioning.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 45
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Finance & Government Initiatives",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A government program supports new businesses by providing tax benefits, incubation support, and startup grants. This reflects:",
+    "options": [
+      "Industry monopoly creation",
+      "Government entrepreneurship initiative",
+      "Currency stabilization policy",
+      "Import substitution"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Government entrepreneurship initiative.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 46
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A sales manager prepares monthly targets and assigns tasks to each salesperson. This is part of:",
+    "options": [
+      "Market Research",
+      "Sales Planning",
+      "Value Proposition",
+      "Branding"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correct Answer: B — Sales Planning.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 47
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Ownership Structures",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "Arjun wants to start a small home-based bakery that he will run alone. He wants full control with minimal legal formalities. The most suitable ownership structure for him is:",
+    "options": [
+      "Partnership",
+      "Company",
+      "Proprietorship",
+      "LLP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Correct Answer: C — Proprietorship.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 48
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit I: Entrepreneurial Foundations, Motivation & Idea Evaluation",
+    "topic": "Idea Generation, Feasibility & Design Thinking",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A team observes customers in markets to understand their daily struggles before designing a product. This reflects:",
+    "options": [
+      "Design thinking",
+      "Discount marketing",
+      "Branding strategy",
+      "Production planning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Design thinking.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 49
+  },
+  {
+    "subject": "Basic Course in Entrepreneurship",
+    "unit": "Unit II: Business Models, Finance, Marketing & Project Planning",
+    "topic": "Marketing Mix, STP & Sales",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "isPYQ": true,
+    "year": "2025-26",
+    "question": "A business adjusts product features, pricing, and distribution to match market needs. This reflects:",
+    "options": [
+      "Marketing Mix",
+      "Market monopoly",
+      "Sales avoidance",
+      "Production expansion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correct Answer: A — Marketing Mix.",
+    "paperTitle": "MBAM 0001 End-Term Examination (2025-26)",
+    "questionNumber": 50
+  }
+]

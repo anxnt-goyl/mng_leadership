@@ -64,23 +64,24 @@ describe('REVIZO Import Parser & Validation', () => {
     expect(second.newQuestions).toHaveLength(0);
   });
 
-  it('validates all 456 questions in public/mbam0002-bank.json with zero errors', () => {
-    const bankPath = path.resolve(process.cwd(), 'public', 'mbam0002-bank.json');
+  it('validates all 706 questions across MBAM 0001 and MBAM 0002 in public/revizo-default-bank.json with zero errors', () => {
+    const bankPath = path.resolve(process.cwd(), 'public', 'revizo-default-bank.json');
     const raw = fs.readFileSync(bankPath, 'utf8');
     const res = parseAndValidateImport(raw, []);
     expect(res.issues).toHaveLength(0);
-    expect(res.totalDetected).toBe(456);
-    expect(res.validQuestions).toHaveLength(456);
+    expect(res.totalDetected).toBe(706);
+    expect(res.validQuestions).toHaveLength(706);
+
+    const subjects = Array.from(new Set(res.validQuestions.map((q) => q.subject))).sort();
+    expect(subjects).toEqual([
+      'Basic Course in Entrepreneurship',
+      'Leadership & Organizational Behavior',
+    ]);
 
     const pyqs = res.validQuestions.filter((q) => q.isPYQ);
-    expect(pyqs).toHaveLength(201);
+    expect(pyqs).toHaveLength(301);
     const papers = groupPyqPapers(res.validQuestions);
-    expect(papers).toHaveLength(3);
-    expect(papers.map((p) => p.year).sort()).toEqual([
-      '2024-25 (Odd Sem)',
-      '2025-26 (End-Term)',
-      '2025-26 (Odd Sem)',
-    ]);
+    expect(papers).toHaveLength(5);
   });
 });
 

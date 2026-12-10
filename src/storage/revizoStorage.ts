@@ -1,4 +1,4 @@
-import defaultMbamRaw from '../data/mbam0002Bank.json';
+import defaultBankRaw from '../data/defaultBank.json';
 import type {
   ProgressExportPayload,
   Question,
@@ -8,7 +8,7 @@ import type {
 import { parseAndValidateImport } from '../utils/importParser';
 
 export const REVIZO_STORAGE_KEY = 'revizo_platform_store_v1';
-export const REVIZO_STORAGE_VERSION = 2;
+export const REVIZO_STORAGE_VERSION = 3;
 
 export const DEFAULT_PREFERENCES: UserPreferences = {
   instantFeedback: true,
@@ -21,7 +21,7 @@ let cachedDefaultBank: Question[] | null = null;
 
 export function getDefaultQuestionBank(): Question[] {
   if (!cachedDefaultBank) {
-    const parsed = parseAndValidateImport(JSON.stringify(defaultMbamRaw), []);
+    const parsed = parseAndValidateImport(JSON.stringify(defaultBankRaw), []);
     cachedDefaultBank = parsed.newQuestions;
   }
   return cachedDefaultBank;
@@ -50,14 +50,19 @@ export function loadStore(): RevizoStore {
 
     const savedBank = Array.isArray(parsed.questionBank) ? parsed.questionBank : [];
     const bankClearedByUser = Boolean(parsed.bankClearedByUser);
+    const savedVersion = typeof parsed.version === 'number' ? parsed.version : 1;
 
-    // Ensure the default MBAM 0002 question bank stays pre-loaded unless explicitly cleared by the user
-    const questionBank =
-      savedBank.length > 0
-        ? savedBank
-        : bankClearedByUser
-          ? []
-          : [...getDefaultQuestionBank()];
+    let questionBank: Question[];
+    if (savedBank.length === 0) {
+      questionBank = bankClearedByUser ? [] : [...getDefaultQuestionBank()];
+    } else if (!bankClearedByUser && savedVersion < REVIZO_STORAGE_VERSION) {
+      // Merge newly added default subjects/questions cleanly without disturbing existing progress
+      const existingIds = new Set(savedBank.map((q) => q.id));
+      const additions = getDefaultQuestionBank().filter((q) => !existingIds.has(q.id));
+      questionBank = [...savedBank, ...additions];
+    } else {
+      questionBank = savedBank;
+    }
 
     return {
       version: REVIZO_STORAGE_VERSION,

@@ -102,13 +102,13 @@ export function ImportPage() {
     setParseError(null);
     setImportBanner(null);
     try {
-      const res = await fetch('/mbam0002-bank.json');
-      if (!res.ok) throw new Error('Could not load /mbam0002-bank.json');
+      const res = await fetch('/revizo-default-bank.json');
+      if (!res.ok) throw new Error('Could not load /revizo-default-bank.json');
       const text = await res.text();
       setRawJson(text);
       runValidation(text);
     } catch (err) {
-      setParseError(err instanceof Error ? err.message : 'Failed to load MBAM 0002 bank.');
+      setParseError(err instanceof Error ? err.message : 'Failed to load default MBAM bank.');
     } finally {
       setLoadingPack(false);
     }
@@ -176,8 +176,8 @@ export function ImportPage() {
             Current Bank Status · {store.questionBank.length} Questions Stored Locally
           </div>
           <p className="text-sm text-[var(--mute)]">
-            Need the exact JSON format? Download the sample template or preview your attached MBAM
-            0002 question bank.
+            Need the exact JSON format? Download the sample template or reload the default MBAM 0001
+            &amp; 0002 question bank.
           </p>
         </div>
 
@@ -197,7 +197,7 @@ export function ImportPage() {
             className="rv-btn rv-btn--orange rv-btn--sm"
           >
             <Database className="w-4 h-4" />
-            <span>{loadingPack ? 'Loading...' : 'Load Attached MBAM 0002 Bank'}</span>
+            <span>{loadingPack ? 'Loading...' : 'Load Default MBAM 0001 + 0002 Bank'}</span>
           </button>
         </div>
       </section>
